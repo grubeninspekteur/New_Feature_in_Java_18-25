@@ -45,6 +45,8 @@ configure(subprojects) {
         runtimeOnly("org.junit.jupiter:junit-jupiter-engine:$junitJupiterVersion")
         implementation("org.junit.jupiter:junit-jupiter-params:$junitJupiterVersion")
         runtimeOnly("org.junit.platform:junit-platform-console:1.9.0")
+        implementation("org.assertj:assertj-core:3.24.2")
+        implementation("com.google.guava:guava:33.6.0-jre")
     }
 
     val jvmVersion = gradleProperties("jvmVersion").get()

@@ -1,0 +1,11 @@
+type: edu
+files:
+  - name: src/Screen.java
+    visible: true
+    placeholders:
+      - offset: 54
+        length: 22
+        placeholder_text: /* add appropriate import */
+  - name: test/Tests.java
+    visible: false
+    propagatable: false

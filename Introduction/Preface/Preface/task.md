@@ -13,6 +13,7 @@ You need the following to follow this course:
 
 * Convenient features simplifying writing Java code
 * API additions
+* Stream Gatherers
 * Virtual Threads
 * Pattern Matching
 * HTTP Client and Server

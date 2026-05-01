@@ -1,0 +1,13 @@
+type: edu
+files:
+  - name: src/example/Task.java
+    visible: true
+    placeholders:
+      - offset: 147
+        length: 348
+        placeholder_text: /* TODO */
+  - name: test/example/Tests.java
+    visible: false
+    propagatable: false
+  - name: src/module-info.java
+    visible: true

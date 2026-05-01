@@ -6,6 +6,7 @@ summary: Explore new features that have been added to the Java language in versi
 programming_language: Java
 content:
   - Introduction
+  - Simplifying Java Code
 environment_settings:
   jvm_language_level: JDK_17
 additional_files:

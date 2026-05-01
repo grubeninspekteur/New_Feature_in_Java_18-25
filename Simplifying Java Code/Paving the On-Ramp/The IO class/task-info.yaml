@@ -1,0 +1,11 @@
+type: edu
+files:
+  - name: src/Task.java
+    visible: true
+    placeholders:
+      - offset: 93
+        length: 178
+        placeholder_text: /* TODO Implement */
+  - name: test/Tests.java
+    visible: false
+    propagatable: false
