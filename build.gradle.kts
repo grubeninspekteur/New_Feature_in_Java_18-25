@@ -1,3 +1,4 @@
+import org.jetbrains.kotlin.gradle.dsl.JvmTarget
 import org.jetbrains.kotlin.gradle.tasks.KotlinCompile
 
 fun gradleProperties(key: String) = providers.gradleProperty(key)
@@ -7,7 +8,7 @@ version = gradleProperties("courseVersion").get()
 
 plugins {
     java
-    val kotlinVersion = "1.9.0"
+    val kotlinVersion = "2.3.21"
     id("org.jetbrains.kotlin.jvm") version kotlinVersion apply false
 }
 
@@ -49,9 +50,9 @@ configure(subprojects) {
     val jvmVersion = gradleProperties("jvmVersion").get()
     tasks {
         withType<KotlinCompile> {
-            kotlinOptions {
-                freeCompilerArgs = listOf("-Xjsr305=strict")
-                jvmTarget = jvmVersion
+            compilerOptions {
+                freeCompilerArgs.add("-Xjsr305=strict")
+                jvmTarget.set(JvmTarget.fromTarget(jvmVersion))
             }
         }
         withType<JavaCompile> {

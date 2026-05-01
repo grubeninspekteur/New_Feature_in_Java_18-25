@@ -1,4 +1,4 @@
-rootProject.name = "JetBrains Academy Java course template"
+rootProject.name = "New Language Features in Java 18-25"
 
 pluginManagement {
     repositories {
