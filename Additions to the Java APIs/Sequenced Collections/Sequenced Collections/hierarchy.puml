@@ -1,0 +1,74 @@
+@startuml
+
+interface Collection<E> {
+  int size();
+  ...();
+}
+
+interface Set
+
+interface SequencedCollection<E> {
+  SequencedCollection<E> reversed();
+  addFirst(E);
+  addLast(E);
+  E getFirst();
+  E getLast();
+  E removeFirst();
+  E removeLast();
+}
+
+interface SequencedSet<E> {
+  SequencedSet<E> reversed();
+}
+
+interface Map<K, V> {
+  V put(K, V);
+  ...();
+}
+
+interface SequencedMap<K, V> {
+  SequencedMap<K, V> reversed();
+  Map.Entry<K, V> firstEntry();
+  Map.Entry<K, V> lastEntry();
+  Map.Entry<K, V> pollFirstEntry();
+  Map.Entry<K, V> pollLastEntry();
+  V putFirst(K, V);
+  V putLast(K, V);
+  SequencedSet<K> sequencedKeySet();
+  SequencedSet<V> sequencedValues();
+  SequencedSet<Map.Entry<K, V>> sequencedEntrySet();
+}
+
+interface NavigableSet<E>
+interface SortedSet<E>
+
+Collection <|-- SequencedCollection
+Collection <|-- Set
+SequencedCollection <|-- SequencedSet
+Set <|-- SequencedSet
+Map <|-- SequencedMap
+Set <|-- SortedSet
+SequencedSet <|-- SortedSet
+SortedSet <|-- NavigableSet
+
+interface List
+class ArrayList
+SequencedCollection <|-- List
+List <|.. ArrayList
+
+class LinkedHashSet
+class TreeSet
+SequencedSet <|.. LinkedHashSet
+NavigableSet <|.. TreeSet
+
+interface NavigableMap<K, V>
+interface SortedMap<K, V>
+SequencedMap <|-- SortedMap
+SortedMap <|-- NavigableMap
+
+class LinkedHashMap
+class TreeMap
+SequencedMap <|.. LinkedHashMap
+NavigableMap <|.. TreeMap
+
+@enduml

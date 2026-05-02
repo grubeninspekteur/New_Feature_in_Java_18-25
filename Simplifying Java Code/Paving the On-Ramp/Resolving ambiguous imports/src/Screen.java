@@ -2,6 +2,7 @@ import module java.base;
 import module java.desktop;
 
 import java.util.List;
+
 public class Screen {
 
   public void main() {

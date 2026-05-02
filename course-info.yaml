@@ -7,6 +7,7 @@ programming_language: Java
 content:
   - Introduction
   - Simplifying Java Code
+  - Additions to the Java APIs
 environment_settings:
   jvm_language_level: JDK_17
 additional_files:

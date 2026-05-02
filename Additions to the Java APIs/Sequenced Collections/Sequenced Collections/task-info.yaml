@@ -1,0 +1,8 @@
+type: theory
+files:
+  - name: src/SequencedCollections.java
+    visible: true
+  - name: hierarchy.puml
+    visible: false
+  - name: hierarchy.svg
+    visible: false
