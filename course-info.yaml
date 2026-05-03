@@ -16,7 +16,6 @@ additional_files:
   - name: build.gradle.kts
   - name: gradle.properties
   - name: settings.gradle.kts
-  - name: .idea/inspectionProfiles/Project_Default.xml
   - name: gradle/wrapper/gradle-wrapper.properties
   - name: common/src/main/java/com/github/grubeninspekteur/java25course/CourseUtils.java
 yaml_version: 5
